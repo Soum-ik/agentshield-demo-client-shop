@@ -1,0 +1,9 @@
+{
+  "name": "corner-shop",
+  "version": "4.2.0",
+  "private": true,
+  "description": "Checkout of the Corner Shop online store",
+  "type": "module",
+  "scripts": { "start": "node src/server.js", "test": "node --test" },
+  "dependencies": { "express": "^5.1.0" }
+}
